@@ -1,0 +1,72 @@
+[
+    {
+        "Product Name": "Calm Green Tea Serum",
+        "Brand": "Missha",
+        "Brand Tier": "A",
+        "Price": 35.65,
+        "final_score": 0.7948808503863489
+    },
+    {
+        "Product Name": "Hydra Propolis Essence",
+        "Brand": "Skinfood",
+        "Brand Tier": "A",
+        "Price": 28.11,
+        "final_score": 0.7940755053460536
+    },
+    {
+        "Product Name": "Radiant Collagen Lotion",
+        "Brand": "Missha",
+        "Brand Tier": "A",
+        "Price": 53.63,
+        "final_score": 0.7921597803247379
+    },
+    {
+        "Product Name": "Calm Ginseng Cleanser",
+        "Brand": "Tony Moly",
+        "Brand Tier": "B",
+        "Price": 15.22,
+        "final_score": 0.720890736468012
+    },
+    {
+        "Product Name": "Soothing Propolis Emulsion",
+        "Brand": "Laneige",
+        "Brand Tier": "B",
+        "Price": 14.55,
+        "final_score": 0.7174491487628778
+    },
+    {
+        "Product Name": "Fresh Niacinamide Cream",
+        "Brand": "Mamonde",
+        "Brand Tier": "A",
+        "Price": 11.44,
+        "final_score": 0.6933169451796503
+    },
+    {
+        "Product Name": "Youth Hyaluronic Acid Essence",
+        "Brand": "Neogen",
+        "Brand Tier": "A",
+        "Price": 75.76,
+        "final_score": 0.6730383508575524
+    },
+    {
+        "Product Name": "Silky Collagen Essence",
+        "Brand": "Skinfood",
+        "Brand Tier": "B",
+        "Price": 22.94,
+        "final_score": 0.6647376128177884
+    },
+    {
+        "Product Name": "Radiant Vitamin C Mist",
+        "Brand": "COSRX",
+        "Brand Tier": "C",
+        "Price": 29.67,
+        "final_score": 0.656186062066732
+    },
+    {
+        "Product Name": "Glow Snail Mucin Essence",
+        "Brand": "Benton",
+        "Brand Tier": "C",
+        "Price": 76.42,
+        "final_score": 0.6528814238116478
+    }
+]
